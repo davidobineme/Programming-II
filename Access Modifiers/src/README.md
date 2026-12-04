@@ -1,0 +1,1 @@
+Bicycle extends Vehicle, so it can access the inherited protected field type and call the inherited protected method displayType() on its own instance, even though the two classes are in different packages. Main calls the public method showDetails(), which uses both protected members from inside the subclass.
